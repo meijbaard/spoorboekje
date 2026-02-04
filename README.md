@@ -1,2 +1,2 @@
-# spoorboekje
+# Spoorboekje
 Een spoorboekje van verschillende stations aan de Oosterspoorlijn.
